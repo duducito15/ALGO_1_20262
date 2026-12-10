@@ -49,9 +49,11 @@ public class Cubo {
 
         if (libres > 0) {
             if (this.contenido <= libres) {
+                destino.setContenido(destino.getContenido()+this.contenido);
                 this.vacio();
             } else {
                 this.contenido = this.contenido - libres;
+                destino.lleno();
             }
         }
     }
