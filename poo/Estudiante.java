@@ -1,9 +1,9 @@
 package poo;
 
 public class Estudiante {
-    double nota1;
-    double nota2;
-    double nota3;
+    private double nota1;
+    private double nota2;
+    private double nota3;
 
     public Estudiante(double n1, double n2, double n3) {
         this.nota1 = n1;
